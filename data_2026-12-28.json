@@ -1,0 +1,1276 @@
+{
+  "slots": {
+    "08": [
+      {
+        "q": "Melyik 19. századi politikai irányzatot képviselték a „centralisták”, mint például Eötvös József vagy Trefort Ágoston?",
+        "o": [
+          "Konzervatívok",
+          "Doktrinérek",
+          "Municipialisták",
+          "Szlávisták"
+        ],
+        "a": "Doktrinérek",
+        "l": "Nehéz",
+        "theme": "magyar történelem",
+        "keywords": "Eötvös József | doktrinérek",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Mi a 'Nagy Reccs' (Big Crunch) elmélet lényege?",
+        "o": [
+          "A világegyetem örökké tágul",
+          "A világegyetem összeomlik önmagába",
+          "Két galaxis ütközése",
+          "Egy fekete lyuk robbanása"
+        ],
+        "a": "A világegyetem összeomlik önmagába",
+        "l": "Közepes",
+        "theme": "csillagászat",
+        "keywords": "Big Crunch | Világegyetem vége",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogy hívják a görög mitológiában a kilencfejű vízi szörnyet, akit Héraklész győzött le?",
+        "o": [
+          "Szkülla",
+          "Khüribdisz",
+          "Lerna-i Hüdra",
+          "Ekhidna"
+        ],
+        "a": "Lerna-i Hüdra",
+        "l": "Közepes",
+        "theme": "mitológia",
+        "keywords": "Hüdra | Héraklész munkái",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik dokumentum a legkorábbi?",
+        "o": [
+          "Az Aranybulla",
+          "A Vérszerződés",
+          "A Tihanyi apátság alapítólevele",
+          "A Halotti beszéd"
+        ],
+        "a": "A Tihanyi apátság alapítólevele",
+        "l": "Nehéz",
+        "theme": "időrend",
+        "keywords": "Történelem | Nyelvemlékek",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik európai országban kezdődött az ipari forradalom a 18. században?",
+        "o": [
+          "Nagy-Britannia",
+          "Franciaország",
+          "Németország",
+          "Hollandia"
+        ],
+        "a": "Nagy-Britannia",
+        "l": "Könnyű",
+        "theme": "világtörténelem",
+        "keywords": "Ipari forradalom | Kezdőhelyszín",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogy hívták a 90-es évek népszerű fiúbandáját, amiben Justin Timberlake is szerepelt?",
+        "o": [
+          "NSYNC",
+          "Backstreet Boys",
+          "98 Degrees",
+          "Westlife"
+        ],
+        "a": "NSYNC",
+        "l": "Közepes",
+        "theme": "retro",
+        "keywords": "NSYNC | Justin Timberlake",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Mi a 'Polenta' magyar megfelelője?",
+        "o": [
+          "Dödölle",
+          "Puliszka",
+          "Tócsni",
+          "Sztrapacska"
+        ],
+        "a": "Puliszka",
+        "l": "Közepes",
+        "theme": "gasztronómia",
+        "keywords": "Puliszka | Kukoricaliszt",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik színésznő kapta a legjobb női alakítás díját Cannes-ban a Déryné, hol van? című filmért?",
+        "o": [
+          "Törőcsik Mari",
+          "Dajka Margit",
+          "Psota Irén",
+          "Ruttkai Éva"
+        ],
+        "a": "Törőcsik Mari",
+        "l": "Nehéz",
+        "theme": "retro mozi",
+        "keywords": "Déryné, hol van? | Cannes-i díj",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogy hívják a szervezet azon képességét, amellyel felismeri és elpusztítja az idegen anyagokat?",
+        "o": [
+          "Immunitás",
+          "Ozmózis",
+          "Metabolizmus",
+          "Regeneráció"
+        ],
+        "a": "Immunitás",
+        "l": "Könnyű",
+        "theme": "életmód és egészség",
+        "keywords": "Immunrendszer | védekezőképesség",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik híres detektív lakik a Baker Street 221B alatt Arthur Conan Doyle műveiben?",
+        "o": [
+          "Sherlock Holmes",
+          "Hercule Poirot",
+          "Miss Marple",
+          "Jules Maigret"
+        ],
+        "a": "Sherlock Holmes",
+        "l": "Könnyű",
+        "theme": "irodalom",
+        "keywords": "Sherlock Holmes | Lakcím",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogyan nevezik az élőlények örökítőanyagának helyét a sejtben?",
+        "o": [
+          "Sejtmag",
+          "Riboszóma",
+          "Vakuólum",
+          "Lizoszóma"
+        ],
+        "a": "Sejtmag",
+        "l": "Nehéz",
+        "theme": "természet-biológia",
+        "keywords": "Sejtmag | DNS",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik ország rendelkezik a világon a leghosszabb tengerparttal?",
+        "o": [
+          "Ausztrália",
+          "Oroszország",
+          "Kanada",
+          "Indonézia"
+        ],
+        "a": "Kanada",
+        "l": "Nehéz",
+        "theme": "földrajz",
+        "keywords": "Kanada | Tengerpart hossza",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Mit jelent a 'glosszárium'?",
+        "o": [
+          "Nyelvtankönyv",
+          "Szójegyzék",
+          "Helyesírási szabályzat",
+          "Térképgyűjtemény"
+        ],
+        "a": "Szójegyzék",
+        "l": "Közepes",
+        "theme": "nyelv-etimológia",
+        "keywords": "Glosszárium | Szókincs",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogy hívták az egyiptomiak írásra használt nádszövetét?",
+        "o": [
+          "Papirusz",
+          "Pergamen",
+          "Agyagtábla",
+          "Selyem"
+        ],
+        "a": "Papirusz",
+        "l": "Könnyű",
+        "theme": "ókor",
+        "keywords": "Papirusz | Íráshordozó",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki írta a Szeptember végén című verset?",
+        "o": [
+          "Petőfi Sándor",
+          "Ady Endre",
+          "Radnóti Miklós",
+          "Juhász Gyula"
+        ],
+        "a": "Petőfi Sándor",
+        "l": "Könnyű",
+        "theme": "magyar irodalom",
+        "keywords": "Petőfi Sándor | Szeptember végén szerzősége",
+        "last_used": "2026-12-28 04:55:20"
+      }
+    ],
+    "10": [
+      {
+        "q": "Melyik népszerű üdítőitalt kezdték el gyártani a kőbányai sörgyárban 1973-ban, a Coca-Cola riválisaként?",
+        "o": [
+          "Márka",
+          "Traubisoda",
+          "Sztár",
+          "Bambi"
+        ],
+        "a": "Sztár",
+        "l": "Nehéz",
+        "theme": "retro",
+        "keywords": "Sztár üdítő | kőbányai gyártás",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik erdélyi fejedelem indított szabadságharcot a Habsburgok ellen 1703-ban?",
+        "o": [
+          "Bocskai István",
+          "Thököly Imre",
+          "II. Rákóczi Ferenc",
+          "Bethlen Gábor"
+        ],
+        "a": "II. Rákóczi Ferenc",
+        "l": "Közepes",
+        "theme": "magyar történelem",
+        "keywords": "II. Rákóczi Ferenc | szabadságharc | 1703 | Habsburgok",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki alakította a 'Tanú' című filmben Pelikán József gátőrt?",
+        "o": [
+          "Kállai Ferenc",
+          "Őze Lajos",
+          "Both Béla",
+          "Márkus László"
+        ],
+        "a": "Kállai Ferenc",
+        "l": "Könnyű",
+        "theme": "retro mozi",
+        "keywords": "Kállai Ferenc | A tanú",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik Babits Mihály-verseskötet jelent meg 1909-ben első önálló kötetként?",
+        "o": [
+          "Herceg, hátha megjön a tél is",
+          "Levelek Iris koszorújából",
+          "Recitativ",
+          "Az istenek halnak, az ember él"
+        ],
+        "a": "Levelek Iris koszorújából",
+        "l": "Nehéz",
+        "theme": "magyar irodalom",
+        "keywords": "Babits Mihály | Első verseskötet",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik Shakespeare-dráma főszereplője a dán királyfi?",
+        "o": [
+          "Macbeth",
+          "Othello",
+          "Hamlet",
+          "Lear király"
+        ],
+        "a": "Hamlet",
+        "l": "Könnyű",
+        "theme": "irodalom",
+        "keywords": "William Shakespeare | Hamlet karaktere",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik zeneművet mutatták be legelőször?",
+        "o": [
+          "Erkel Ferenc: Bánk bán",
+          "Kodály Zoltán: Háry János",
+          "Bartók Béla: A kékszakállú herceg vára",
+          "Liszt Ferenc: Magyar rapszódiák"
+        ],
+        "a": "Liszt Ferenc: Magyar rapszódiák",
+        "l": "Nehéz",
+        "theme": "időrend",
+        "keywords": "Zene | Klasszikusok",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik nyelvből került a magyarba a 'pék' szavunk?",
+        "o": [
+          "Francia",
+          "Német",
+          "Olasz",
+          "Szláv"
+        ],
+        "a": "Német",
+        "l": "Könnyű",
+        "theme": "nyelv-etimológia",
+        "keywords": "Pék | német kölcsönszó",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki az északi mitológia legszebb istene, akit fagyönggyel öltek meg?",
+        "o": [
+          "Baldur",
+          "Freyr",
+          "Hermod",
+          "Ullr"
+        ],
+        "a": "Baldur",
+        "l": "Közepes",
+        "theme": "mitológia",
+        "keywords": "Baldur | Fagyöngy",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogy hívják a Föld legkülső, szilárd kőzetburkát?",
+        "o": [
+          "Mag",
+          "Köpeny",
+          "Litoszféra",
+          "Asztenoszféra"
+        ],
+        "a": "Litoszféra",
+        "l": "Közepes",
+        "theme": "földrajz",
+        "keywords": "Litoszféra | Kőzetburok",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik emlősrendbe tartozik a 'vakond'?",
+        "o": [
+          "Rovarevők",
+          "Rágcsálók",
+          "Ragadozók",
+          "Párosujjú patások"
+        ],
+        "a": "Rovarevők",
+        "l": "Nehéz",
+        "theme": "természet-biológia",
+        "keywords": "Vakond | rendszertan",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki találta fel az első elektromos elemet (galvánelemet)?",
+        "o": [
+          "André-Marie Ampère",
+          "Georg Ohm",
+          "Alessandro Volta",
+          "Benjamin Franklin"
+        ],
+        "a": "Alessandro Volta",
+        "l": "Könnyű",
+        "theme": "nagy felfedezések és találmányok",
+        "keywords": "Alessandro Volta | Elektromos elem",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki volt Franciaország császára, akit 1815-ben a waterlooi csatában végleg legyőztek?",
+        "o": [
+          "I. Napóleon",
+          "XVI. Lajos",
+          "Charles de Gaulle",
+          "V. Károly"
+        ],
+        "a": "I. Napóleon",
+        "l": "Könnyű",
+        "theme": "világtörténelem",
+        "keywords": "Napóleon | Waterlooi csata",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik ásványi anyag elengedhetetlen a pajzsmirigy normál működéséhez?",
+        "o": [
+          "Jód",
+          "Vas",
+          "Magnézium",
+          "Réz"
+        ],
+        "a": "Jód",
+        "l": "Közepes",
+        "theme": "életmód és egészség",
+        "keywords": "Pajzsmirigy | jód szükséglet",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik húsrészből vágják a 'T-bone' steaket?",
+        "o": [
+          "Comb",
+          "Gerinc (hátszín és bélszín)",
+          "Lapocka",
+          "Szegy"
+        ],
+        "a": "Gerinc (hátszín és bélszín)",
+        "l": "Nehéz",
+        "theme": "gasztronómia",
+        "keywords": "T-bone steak | Marhahús részek",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik császár építtetett falat Britanniában a birodalom határainak védelmére?",
+        "o": [
+          "Hadrianus",
+          "Antoninus",
+          "Septimius Severus",
+          "Commodus"
+        ],
+        "a": "Hadrianus",
+        "l": "Közepes",
+        "theme": "ókor",
+        "keywords": "Hadrianus | fal",
+        "last_used": "2026-12-28 04:55:20"
+      }
+    ],
+    "12": [
+      {
+        "q": "Melyik magyar király alapította az esztergomi érsekséget?",
+        "o": [
+          "IV. Béla",
+          "Szent István",
+          "Könyves Kálmán",
+          "I. László"
+        ],
+        "a": "Szent István",
+        "l": "Könnyű",
+        "theme": "magyar történelem",
+        "keywords": "esztergomi érsekség | Szent István | egyház | Árpád-kor",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik történelmi folyamat alapozta meg a nyugati civilizáció globális felemelkedését a 16. századtól?",
+        "o": [
+          "A pápaság politikai egységesítése",
+          "A tudományos forradalom és a tőkés világgazdaság központjának Európába kerülése",
+          "A buddhizmus nyugati terjedése",
+          "Az ázsiai birodalmak teljes technológiai hanyatlása"
+        ],
+        "a": "A tudományos forradalom és a tőkés világgazdaság központjának Európába kerülése",
+        "l": "Közepes",
+        "theme": "világtörténelem",
+        "keywords": "Nyugat | felemelkedés",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Mi okozza a légnyomáskülönbséget a sarkok és az egyenlítő között globális szinten?",
+        "o": [
+          "A Föld mágneses tere",
+          "A napsugarak eltérő beesési szöge",
+          "A tengeráramlások iránya",
+          "A Hold gravitációja"
+        ],
+        "a": "A napsugarak eltérő beesési szöge",
+        "l": "Nehéz",
+        "theme": "földrajz",
+        "keywords": "Meteorológia | globális légkörzés",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik Csehov-egyfelvonásosban szerepel egy hitelező és egy özvegy váratlan párbaja?",
+        "o": [
+          "Három nővér",
+          "Ivanov",
+          "A cseresnyéskert",
+          "A medve"
+        ],
+        "a": "A medve",
+        "l": "Közepes",
+        "theme": "irodalom",
+        "keywords": "Anton Csehov | A medve azonosítása",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik nyelvből vettük át a 'szalámi' szót?",
+        "o": [
+          "Spanyol",
+          "Olasz",
+          "Görög",
+          "Szerb"
+        ],
+        "a": "Olasz",
+        "l": "Könnyű",
+        "theme": "nyelv-etimológia",
+        "keywords": "Szalámi | olasz eredet",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogy hívják a madarak és a repülő hüllők tollainak, pikkelyeinek alapanyagát?",
+        "o": [
+          "Kollagén",
+          "Keratin",
+          "Kitin",
+          "Kálcium"
+        ],
+        "a": "Keratin",
+        "l": "Nehéz",
+        "theme": "természet-biológia",
+        "keywords": "Keratin | Szaruképletek",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik sumer városból indult el a Biblia szerint Ábrahám?",
+        "o": [
+          "Babilon",
+          "Ur",
+          "Uruk",
+          "Lagas"
+        ],
+        "a": "Ur",
+        "l": "Közepes",
+        "theme": "ókor",
+        "keywords": "Mezopotámia | Ur",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogy nevezzük a pozitív töltésű ionokat?",
+        "o": [
+          "Anion",
+          "Kation",
+          "Neutron",
+          "Izotóp"
+        ],
+        "a": "Kation",
+        "l": "Könnyű",
+        "theme": "kémia",
+        "keywords": "Kation | Ionok",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "A római mitológiában ki a kétarcú isten, aki a kezdetek és a végek, valamint a kapuk és átjárók őrzője?",
+        "o": [
+          "Quirinus",
+          "Janus",
+          "Terminus",
+          "Saturnus"
+        ],
+        "a": "Janus",
+        "l": "Nehéz",
+        "theme": "mitológia",
+        "keywords": "Janus | Kapuk istene",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik magyar költő élt a legkorábban?",
+        "o": [
+          "Janus Pannonius",
+          "Balassi Bálint",
+          "Zrínyi Miklós",
+          "Csokonai Vitéz Mihály"
+        ],
+        "a": "Janus Pannonius",
+        "l": "Közepes",
+        "theme": "időrend",
+        "keywords": "Irodalom | Történelem",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik gyógynövény főzete ajánlott leginkább görcsoldásra és nyugtatásra?",
+        "o": [
+          "Orvosi székfű",
+          "Csalán",
+          "Útifű",
+          "Pitypang"
+        ],
+        "a": "Orvosi székfű",
+        "l": "Könnyű",
+        "theme": "életmód és egészség",
+        "keywords": "Kamilla | görcsoldó hatás",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik Kosztolányi Dezső-verseskötet tartalmazza a „Halotti beszéd” című verset?",
+        "o": [
+          "Négy fal között",
+          "A szegény kisgyermek panaszai",
+          "Számadás",
+          "Esti Kornél éneke"
+        ],
+        "a": "Számadás",
+        "l": "Közepes",
+        "theme": "magyar irodalom",
+        "keywords": "Kosztolányi Dezső | Halotti beszéd kötete",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki énekelte a 'Pá, kis aranyom, pá' című dalt az eredeti filmben?",
+        "o": [
+          "Perczel Zita",
+          "Turay Ida",
+          "Tolnay Klári",
+          "Rökk Marika"
+        ],
+        "a": "Perczel Zita",
+        "l": "Nehéz",
+        "theme": "retro mozi",
+        "keywords": "Perczel Zita | Lovagias ügy",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik amerikai sorozatban nyomozott Fox Mulder és Dana Scully paranormális jelenségek után?",
+        "o": [
+          "X-akták",
+          "Twin Peaks",
+          "Vészhelyzet",
+          "Millennium"
+        ],
+        "a": "X-akták",
+        "l": "Könnyű",
+        "theme": "retro",
+        "keywords": "X-akták | Sci-fi sorozat",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki volt az a japán kémikus, aki 1908-ban izolálta és elnevezte az umami ízt?",
+        "o": [
+          "Kikunae Ikeda",
+          "Hideki Shirakawa",
+          "Ryoji Noyori",
+          "Kenichi Fukui"
+        ],
+        "a": "Kikunae Ikeda",
+        "l": "Nehéz",
+        "theme": "gasztronómia",
+        "keywords": "Kikunae Ikeda | Umami felfedezése",
+        "last_used": "2026-12-28 04:55:20"
+      }
+    ],
+    "14": [
+      {
+        "q": "Melyik évben forgatták a Meseautó fekete-fehér eredetijét?",
+        "o": [
+          "1931",
+          "1934",
+          "1936",
+          "1939"
+        ],
+        "a": "1934",
+        "l": "Nehéz",
+        "theme": "retro mozi",
+        "keywords": "Meseautó | Készítés éve",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Milyen típusú sejtosztódással jönnek létre az ivarsejtek?",
+        "o": [
+          "Mitozis",
+          "Meiózis",
+          "Hasadás",
+          "Bimbózás"
+        ],
+        "a": "Meiózis",
+        "l": "Nehéz",
+        "theme": "természet-biológia",
+        "keywords": "Ivarsejtek | Meiózis",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hány alapmártást (sauces mères) különített el Auguste Escoffier a modern francia konyhaművészet alapjaként?",
+        "o": [
+          "4",
+          "5",
+          "6",
+          "3"
+        ],
+        "a": "5",
+        "l": "Nehéz",
+        "theme": "gasztronómia",
+        "keywords": "Auguste Escoffier | Alapmártások száma",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogy hívták a 'Jóbarátok' sorozat kávézóját?",
+        "o": [
+          "Central Perk",
+          "Coffee Place",
+          "Friends Cafe",
+          "Monika's"
+        ],
+        "a": "Central Perk",
+        "l": "Könnyű",
+        "theme": "retro",
+        "keywords": "Central Perk | Jóbarátok",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki a görög mitológiában az Alvilág révésze, aki a lelkeket szállítja a Sztüx folyón?",
+        "o": [
+          "Thanatosz",
+          "Hüpnosz",
+          "Kharón",
+          "Hermész"
+        ],
+        "a": "Kharón",
+        "l": "Közepes",
+        "theme": "mitológia",
+        "keywords": "Kharón | Alvilági révész",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik országban található a legtöbb időzóna?",
+        "o": [
+          "Oroszország",
+          "USA",
+          "Franciaország",
+          "Kína"
+        ],
+        "a": "Franciaország",
+        "l": "Nehéz",
+        "theme": "földrajz",
+        "keywords": "Franciaország | Időzónák száma",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik fáraó sírját találták meg érintetlenül 1922-ben?",
+        "o": [
+          "I. Széthi",
+          "Tutanhamon",
+          "II. Ramszesz",
+          "Echnaton"
+        ],
+        "a": "Tutanhamon",
+        "l": "Közepes",
+        "theme": "ókor",
+        "keywords": "Egyiptom | Tutanhamon",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Mi Dánia fővárosa?",
+        "o": [
+          "Aarhus",
+          "Koppenhága",
+          "Odense",
+          "Aalborg"
+        ],
+        "a": "Koppenhága",
+        "l": "Közepes",
+        "theme": "ország-város",
+        "keywords": "Dánia | Koppenhága",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik híres magyar született a legkorábban?",
+        "o": [
+          "Semmelweis Ignác",
+          "Jedlik Ányos",
+          "Széchenyi István",
+          "Deák Ferenc"
+        ],
+        "a": "Széchenyi István",
+        "l": "Nehéz",
+        "theme": "időrend",
+        "keywords": "Személyiségek | Reformkor",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik vitamin képződik az emberi bőrben napsugárzás hatására?",
+        "o": [
+          "D-vitamin",
+          "B12-vitamin",
+          "K-vitamin",
+          "A-vitamin"
+        ],
+        "a": "D-vitamin",
+        "l": "Könnyű",
+        "theme": "életmód és egészség",
+        "keywords": "D-vitamin | UV-sugárzás hatása",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki volt Adolf Hitler pártjának neve, amely hatalomra jutott Németországban 1933-ban?",
+        "o": [
+          "Kommunista Párt",
+          "Nemzetiszocialista Párt",
+          "Konzervatív Párt",
+          "Szociáldemokrata Párt"
+        ],
+        "a": "Nemzetiszocialista Párt",
+        "l": "Könnyű",
+        "theme": "világtörténelem",
+        "keywords": "Hitler | NSDAP | náci párt | Németország",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik Gabriel García Márquez-regényben jelenik meg Macondo városa?",
+        "o": [
+          "A szerelem a kolera idején",
+          "Az ezredes úrnak nincs aki írjon",
+          "Száz év magány",
+          "Az ősz patriarchája"
+        ],
+        "a": "Száz év magány",
+        "l": "Közepes",
+        "theme": "irodalom",
+        "keywords": "Gabriel García Márquez | Macondo helyszíne",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Milyen nyelvből származik a 'garázs' szavunk?",
+        "o": [
+          "Angol",
+          "Német",
+          "Francia",
+          "Holland"
+        ],
+        "a": "Francia",
+        "l": "Könnyű",
+        "theme": "nyelv-etimológia",
+        "keywords": "Garázs | etimológia",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki fedezte fel a DNS kettős spirál szerkezetét 1953-ban?",
+        "o": [
+          "Gregor Mendel",
+          "Charles Darwin",
+          "James Watson és Francis Crick",
+          "Louis Pasteur"
+        ],
+        "a": "James Watson és Francis Crick",
+        "l": "Közepes",
+        "theme": "nagy felfedezések és találmányok",
+        "keywords": "DNS | Kettős spirál felfedezése",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik csatában győzte le János Hunyadi az oszmán sereget 1456-ban, megmentve Magyarországot a további terjeszkedéstől?",
+        "o": [
+          "Mohácsi csata",
+          "Rigómezei csata",
+          "Nándorfehérvári csata",
+          "Várnai csata"
+        ],
+        "a": "Nándorfehérvári csata",
+        "l": "Könnyű",
+        "theme": "magyar történelem",
+        "keywords": "Hunyadi János | Nándorfehérvár | 1456 | oszmán",
+        "last_used": "2026-12-28 04:55:20"
+      }
+    ],
+    "16": [
+      {
+        "q": "Hogy hívták a Macskafogó című rajzfilm egér-főhősét?",
+        "o": [
+          "Grabowski",
+          "Lusta Dick",
+          "Mr. Teufel",
+          "Safranek"
+        ],
+        "a": "Grabowski",
+        "l": "Könnyű",
+        "theme": "retro",
+        "keywords": "Grabowski | Macskafogó",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Mi a 'Quiche' alapja?",
+        "o": [
+          "Kelt tészta",
+          "Omlós tészta",
+          "Piskóta",
+          "Leveles tészta"
+        ],
+        "a": "Omlós tészta",
+        "l": "Közepes",
+        "theme": "gasztronómia",
+        "keywords": "Quiche | Francia sós pite",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki volt az a görög szobrász, aki beleszeretett saját elefántcsont szobrába?",
+        "o": [
+          "Pygmalion",
+          "Daidalosz",
+          "Heidiasz",
+          "Praxitelész"
+        ],
+        "a": "Pygmalion",
+        "l": "Nehéz",
+        "theme": "mitológia",
+        "keywords": "Pygmalion | Galateia",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik Camus-regényben tör ki járvány egy algériai városban?",
+        "o": [
+          "A közöny",
+          "A bukás",
+          "A pestis",
+          "A száműzetés és az ország"
+        ],
+        "a": "A pestis",
+        "l": "Közepes",
+        "theme": "irodalom",
+        "keywords": "Albert Camus | A pestis helyszíne",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik a világ legmélyebb édesvízű tava?",
+        "o": [
+          "Viktória-tó",
+          "Bajkál-tó",
+          "Tanganyika-tó",
+          "Kaszpi-tenger"
+        ],
+        "a": "Bajkál-tó",
+        "l": "Közepes",
+        "theme": "földrajz",
+        "keywords": "Bajkál-tó | Legmélyebb tó",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki fedezte fel az oxigént (függetlenül Scheele-től)?",
+        "o": [
+          "Joseph Priestley",
+          "Antoine Lavoisier",
+          "Humphry Davy",
+          "Michael Faraday"
+        ],
+        "a": "Joseph Priestley",
+        "l": "Közepes",
+        "theme": "nagy felfedezések és találmányok",
+        "keywords": "Joseph Priestley | Oxigén felfedezése",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik kínai vezető hirdette meg a Kulturális Forradalmat 1966-ban?",
+        "o": [
+          "Teng Hsziao-ping",
+          "Mao Ce-tung",
+          "Csou En-laj",
+          "Liu Sao-csi"
+        ],
+        "a": "Mao Ce-tung",
+        "l": "Könnyű",
+        "theme": "világtörténelem",
+        "keywords": "Mao Ce-tung | kulturális forradalom | Kína | 1966",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki játszotta Baradlay Ödönt A kőszívű ember fiai című filmben?",
+        "o": [
+          "Bitskey Tibor",
+          "Mécs Károly",
+          "Tordy Géza",
+          "Sinkovits Imre"
+        ],
+        "a": "Bitskey Tibor",
+        "l": "Nehéz",
+        "theme": "retro mozi",
+        "keywords": "Bitskey Tibor | A kőszívű ember fiai",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogy hívjuk a világűr azon tartományát, ahol a víz folyékony maradhat egy bolygón?",
+        "o": [
+          "Oort-felhő",
+          "Lakható övezet",
+          "Kuiper-öv",
+          "Eseményhorizont"
+        ],
+        "a": "Lakható övezet",
+        "l": "Közepes",
+        "theme": "csillagászat",
+        "keywords": "Lakható övezet | Élet feltételei",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik állat a világ leghosszabb ideig élő gerincese (akár 400 évig is élhet)?",
+        "o": [
+          "Óriásteknős",
+          "Grönlandi bálna",
+          "Grönlandi cápa",
+          "Koi ponty"
+        ],
+        "a": "Grönlandi cápa",
+        "l": "Nehéz",
+        "theme": "természet-biológia",
+        "keywords": "Grönlandi cápa | Élettartam",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogy hívták a rabszolgák felszabadításának folyamatát Rómában?",
+        "o": [
+          "Emancipatio",
+          "Manumissio",
+          "Proscriptio",
+          "Adoptio"
+        ],
+        "a": "Manumissio",
+        "l": "Nehéz",
+        "theme": "ókor",
+        "keywords": "Róma | manumissio",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik szó származik a francia 'fauteuil' szóból?",
+        "o": [
+          "Fotel",
+          "Asztal",
+          "Szekrény",
+          "Ágy"
+        ],
+        "a": "Fotel",
+        "l": "Könnyű",
+        "theme": "nyelv-etimológia",
+        "keywords": "Fotel | francia jövevényszó",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki volt az 1848–49-es szabadságharc katonai főparancsnoka?",
+        "o": [
+          "Kossuth Lajos",
+          "Petőfi Sándor",
+          "Görgei Artúr",
+          "Bem József"
+        ],
+        "a": "Görgei Artúr",
+        "l": "Könnyű",
+        "theme": "magyar történelem",
+        "keywords": "Görgei Artúr | szabadságharc | 1848 | honvédség",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik volt az első magyar tudományos intézmény?",
+        "o": [
+          "A Magyar Tudományos Akadémia",
+          "A Nemzeti Múzeum",
+          "Az Országos Széchényi Könyvtár",
+          "A Műegyetem"
+        ],
+        "a": "Az Országos Széchényi Könyvtár",
+        "l": "Nehéz",
+        "theme": "időrend",
+        "keywords": "Kultúra | Tudomány",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik gyógynövény segít leginkább az elalvási nehézségek és szorongás esetén?",
+        "o": [
+          "Levendula",
+          "Menta",
+          "Gyömbér",
+          "Zsálya"
+        ],
+        "a": "Levendula",
+        "l": "Könnyű",
+        "theme": "életmód és egészség",
+        "keywords": "Levendula | nyugtató hatás",
+        "last_used": "2026-12-28 04:55:20"
+      }
+    ],
+    "18": [
+      {
+        "q": "Melyik ország irodalmához köthető a Grimm testvérek mesegyűjteménye?",
+        "o": [
+          "Németország",
+          "Franciaország",
+          "Anglia",
+          "Oroszország"
+        ],
+        "a": "Németország",
+        "l": "Könnyű",
+        "theme": "irodalom",
+        "keywords": "Grimm testvérek | Származás",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Mi a neve az első mesterséges holdnak, amelyet 1957-ben lőttek fel?",
+        "o": [
+          "Explorer 1",
+          "Sputnik 1",
+          "Vostok 1",
+          "Apollo 11"
+        ],
+        "a": "Sputnik 1",
+        "l": "Közepes",
+        "theme": "csillagászat",
+        "keywords": "Sputnik 1 | Űrkorszak kezdete",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik magyarországi kígyó nem mérges, bár sokan félnek tőle?",
+        "o": [
+          "Vízisikló",
+          "Rákosi vipera",
+          "Homoki vipera",
+          "Keresztes vipera"
+        ],
+        "a": "Vízisikló",
+        "l": "Nehéz",
+        "theme": "természet-biológia",
+        "keywords": "Vízisikló | ártalmatlan",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Mi Lettország fővárosa?",
+        "o": [
+          "Liepāja",
+          "Daugavpils",
+          "Jelgava",
+          "Riga"
+        ],
+        "a": "Riga",
+        "l": "Nehéz",
+        "theme": "ország-város",
+        "keywords": "Lettország | Riga",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik háború zajlott Róma és Karthágó között?",
+        "o": [
+          "Peloponnészoszi",
+          "Pun",
+          "Márk",
+          "Gall"
+        ],
+        "a": "Pun",
+        "l": "Közepes",
+        "theme": "ókor",
+        "keywords": "Róma | pun háborúk",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki a hindu mitológia három főistenének (Trimúrti) egyike, aki a világ fenntartásáért és védelméért felelős?",
+        "o": [
+          "Siva",
+          "Brahma",
+          "Visnu",
+          "Ganésha"
+        ],
+        "a": "Visnu",
+        "l": "Nehéz",
+        "theme": "mitológia",
+        "keywords": "Visnu | Világ fenntartója",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik Mikszáth Kálmán-mű szól különös, legendás palócokról?",
+        "o": [
+          "A Noszty fiú esete Tóth Marival",
+          "Szent Péter esernyője",
+          "A jó palócok",
+          "Beszterce ostroma"
+        ],
+        "a": "A jó palócok",
+        "l": "Könnyű",
+        "theme": "magyar irodalom",
+        "keywords": "Mikszáth Kálmán | A jó palócok témája",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki volt az első ember, aki körbehajózta a Földet expedíciójának részeként, bár ő maga nem élte meg a visszatérést?",
+        "o": [
+          "Vasco da Gama",
+          "Amerigo Vespucci",
+          "Ferdinand Magellán",
+          "Francis Drake"
+        ],
+        "a": "Ferdinand Magellán",
+        "l": "Könnyű",
+        "theme": "világtörténelem",
+        "keywords": "Magellán | körülhajózás | felfedezés | 1522",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Ki volt a 90-es évek 'Kung-fu' sztárja, aki a 'Walker, a texasi kopó' című sorozatban játszott?",
+        "o": [
+          "Chuck Norris",
+          "Steven Seagal",
+          "Jean-Claude Van Damme",
+          "Jackie Chan"
+        ],
+        "a": "Chuck Norris",
+        "l": "Könnyű",
+        "theme": "retro",
+        "keywords": "Chuck Norris | Sorozat",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Honnan ered a 'szarkazmus' szó?",
+        "o": [
+          "Görög (húst tépni)",
+          "Latin (nevetni)",
+          "Francia (gúnyolódni)",
+          "Angol (szúrni)"
+        ],
+        "a": "Görög (húst tépni)",
+        "l": "Nehéz",
+        "theme": "nyelv-etimológia",
+        "keywords": "Szarkazmus | Etimológia",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik filmben hangzik el a híres 'Az oroszok már a spájzban vannak' mondat?",
+        "o": [
+          "A tanú",
+          "A tizedes meg a többiek",
+          "Mágnás Miska",
+          "Körhinta"
+        ],
+        "a": "A tizedes meg a többiek",
+        "l": "Közepes",
+        "theme": "retro mozi",
+        "keywords": "A tizedes meg a többiek | Szállóige",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik dunai csatában győzték le a Habsburgok flottáját a magyarok 1849-ben?",
+        "o": [
+          "Komáromi csata",
+          "Győri ütközet",
+          "Paksi ütközet",
+          "Érsekújvári csata"
+        ],
+        "a": "Paksi ütközet",
+        "l": "Közepes",
+        "theme": "magyar történelem",
+        "keywords": "paksi ütközet | 1849 | dunai flotta | szabadságharc",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik sportágban nyertünk előbb olimpiai aranyat?",
+        "o": [
+          "Vízilabda",
+          "Úszás",
+          "Vívás",
+          "Torna"
+        ],
+        "a": "Úszás",
+        "l": "Nehéz",
+        "theme": "időrend",
+        "keywords": "Sport | Olimpia",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Melyik szervünk termeli a tesztoszteron hormont a legnagyobb mennyiségben férfiaknál?",
+        "o": [
+          "Herék",
+          "Mellékvese",
+          "Pajzsmirigy",
+          "Agyalapi mirigy"
+        ],
+        "a": "Herék",
+        "l": "Könnyű",
+        "theme": "életmód és egészség",
+        "keywords": "Tesztoszteron | nemi hormon termelés",
+        "last_used": "2026-12-28 04:55:20"
+      },
+      {
+        "q": "Hogy hívják a vákum alatt, alacsony hőmérsékleten történő főzési eljárást?",
+        "o": [
+          "Sous-vide",
+          "Flambírozás",
+          "Grillezés",
+          "Gőzölés"
+        ],
+        "a": "Sous-vide",
+        "l": "Közepes",
+        "theme": "gasztronómia",
+        "keywords": "Sous-vide | Konyhatechnológia",
+        "last_used": "2026-12-28 04:55:20"
+      }
+    ]
+  }
+}
